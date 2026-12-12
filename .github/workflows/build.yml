@@ -250,9 +250,10 @@ jobs:
         run: bash scripts/fetch.sh
 
       - name: 叠补丁
-        run: bash scripts/apply.sh
-        run: bash add_sus_lineage_hide.sh
-        run: bash aosp_selinux_hide.sh
+        run: |
+          bash scripts/apply.sh
+          bash add_sus_lineage_hide.sh
+          bash aosp_selinux_hide.sh
 
       - name: 去掉版本串里的 -dirty
         run: |
