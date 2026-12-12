@@ -252,8 +252,8 @@ jobs:
       - name: 叠补丁
         run: |
           bash scripts/apply.sh
-          bash add_sus_lineage_hide.sh
-          bash aosp_selinux_hide.sh
+          bash add_sus_lineage_hide.sh kernel/
+          bash aosp_selinux_hide.sh kernel/
 
       - name: 去掉版本串里的 -dirty
         run: |
