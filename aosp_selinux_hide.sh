@@ -115,7 +115,7 @@ index b637cd8e..08b27cdb 100644
  endif
  KSU_BRANCH_NAME := $(shell cd $(KSU_SRC); $(GIT_BIN) branch --show-current 2>/dev/null || echo "unknown")
  
-diff --git a/kernel/feature/selinux_hide/selinux_hide_auto.c b/kernel/feature/selinux_hide/selinux_hide_auto.c
+diff --git a/kernel/feature/selinux_hide/selinux_hide.c b/kernel/feature/selinux_hide/selinux_hide.c
 index eb268b11..34ada1cf 100644
 --- a/kernel/feature/selinux_hide/selinux_hide.c
 +++ b/kernel/feature/selinux_hide/selinux_hide.c
