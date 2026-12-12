@@ -117,8 +117,8 @@ index b637cd8e..08b27cdb 100644
  
 diff --git a/kernel/feature/selinux_hide/selinux_hide_auto.c b/kernel/feature/selinux_hide/selinux_hide_auto.c
 index eb268b11..34ada1cf 100644
---- a/kernel/feature/selinux_hide/selinux_hide_auto.c
-+++ b/kernel/feature/selinux_hide/selinux_hide_auto.c
+--- a/kernel/feature/selinux_hide/selinux_hide.c
++++ b/kernel/feature/selinux_hide/selinux_hide.c
 @@ -193,6 +193,9 @@ static ssize_t my_write_context(struct file *file, char *buf, size_t size)
      if (likely(ksu_get_uid_t(current_uid()) < 10000)) {
          return orig_context_write(file, buf, size);
